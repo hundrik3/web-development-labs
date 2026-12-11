@@ -71,3 +71,6 @@ h2 { font-size: 16pt; break-after: avoid; }
 .history-scroll { overflow: visible; }
 .history-table { width: 100%; font-size: 9pt; border-collapse: collapse; }
 .history-table th, .history-table td { border: 1px solid black; padding: 4pt; }
+
+/* Landing page */
+main:has(#advantages) .btn, #contacts form { display: none !important; }

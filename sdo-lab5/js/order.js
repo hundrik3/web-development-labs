@@ -50,9 +50,9 @@ document.querySelector('.lunch-main').addEventListener('click', function (event)
 });
 
 orderForm.addEventListener('submit', function (event) {
-    if (!selectedDishes.soup || !selectedDishes.main_dish || !selectedDishes.drink) {
+    if (Object.values(selectedDishes).every(dish => dish === null)) {
         event.preventDefault();
-        orderError.textContent = 'Выберите суп, главное блюдо и напиток перед отправкой заказа.';
+        orderError.textContent = 'Выберите хотя бы одно блюдо перед отправкой заказа.';
         orderError.hidden = false;
     }
 });
