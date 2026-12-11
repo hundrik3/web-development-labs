@@ -1,0 +1,196 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    font-family: "Roboto", Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #222;
+    background-color: white;
+}
+
+.page-header, .page-main {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.page-main {
+    flex: 1;
+    padding-top: 0;
+}
+
+h1 {
+    margin: 0 0 20px;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.navigation {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+a {
+    font-family: "Roboto", Arial, sans-serif;
+    font-size: 18px;
+    color: #222;
+    text-decoration: none;
+}
+
+a:hover, .navigation .active {
+    color: tomato;
+}
+
+section {
+    margin-bottom: 36px;
+}
+
+h2 {
+    margin: 0 0 16px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.about-image {
+    display: block;
+    width: 70%;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+p {
+    margin: 0 0 16px;
+}
+
+ul {
+    margin: 0;
+    padding-left: 24px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+.popular-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.popular-table th, .popular-table td {
+    border: 1px solid #222;
+    padding: 12px;
+    overflow-wrap: anywhere;
+}
+
+.popular-table th:last-child,
+.popular-table td:last-child {
+    white-space: nowrap;
+}
+
+@media screen and (min-width: 601px) {
+    .popular-table th, .popular-table td {
+        white-space: nowrap;
+        padding: 8px;
+        font-size: clamp(13px, 2vw, 18px);
+    }
+}
+
+.popular-table th {
+    font-weight: 700;
+    background-color: #f4f4f4;
+}
+
+.page-footer {
+    margin-top: 24px;
+    padding: 28px 24px;
+    background-color: black;
+    color: white;
+}
+
+.page-footer p {
+    max-width: 1052px;
+    margin: 0 auto;
+}
+
+.page-footer a {
+    color: white;
+}
+
+.page-footer a:hover {
+    color: tomato;
+}
+
+@media (max-width: 800px) {
+    .navigation {
+        justify-content: space-between;
+    }
+
+    .about-image {
+        width: 500px;
+    }
+
+}
+
+@media (max-width: 600px) {
+    h1 {
+        text-align: center;
+    }
+
+    .navigation {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navigation a {
+        font-size: 22px;
+    }
+
+    .about-image {
+        width: 100%;
+    }
+
+    .popular-table {
+        font-size: 16px;
+    }
+
+    .popular-table th, .popular-table td {
+        padding: 6px;
+    }
+}
+
+@media (max-width: 400px) {
+    .popular-table {
+        font-size: 14px;
+    }
+}
+
+.form-page { max-width: 760px; }
+.field { margin-bottom: 18px; }
+.field > label { display: block; margin-bottom: 6px; font-weight: bold; }
+input:not([type="radio"]):not([type="checkbox"]), select, textarea { width: 100%; padding: 10px 12px; font: inherit; border: 1px solid gray; border-radius: 5px; background: white; color: black; }
+textarea { min-height: 140px; resize: vertical; }
+fieldset { margin: 0 0 18px; padding: 12px; border: 1px solid gray; }
+legend { padding: 0 5px; font-weight: bold; }
+.choice { display: flex; align-items: flex-start; gap: 8px; margin: 8px 0; }
+.choice input { margin-top: 6px; flex-shrink: 0; }
+button { padding: 11px 24px; font: inherit; border: 1px solid black; border-radius: 5px; background: tomato; color: black; cursor: pointer; }
+button:hover { background: white; }
+.note { font-size: 14px; color: #555; }
+.login-page { background: #333 url("images/lunch.jpg") center / cover no-repeat fixed; }
+.login-page .page-header { background: rgba(255,255,255,.95); }
+.login-screen { display: flex; align-items: center; justify-content: center; padding: 24px; }
+.login-card { width: 100%; max-width: 400px; padding: 30px; border-radius: 12px; background: white; }
+.login-card button { width: 100%; }
+input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-visible, a:focus-visible { outline: 2px solid tomato; outline-offset: 3px; }
+@media (max-width: 400px) { .page-header, .page-main { padding-left: 16px; padding-right: 16px; } .popular-table th, .popular-table td { padding: 4px; } }

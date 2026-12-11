@@ -1,0 +1,38 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Roboto", Arial, sans-serif; font-size: 16px; line-height: 1.5; color: #222; background: #f5f5f5; }
+a { color: #9c321c; }
+.page { max-width: 760px; margin: 32px auto; padding: 28px; background: white; border: 1px solid #ddd; border-radius: 12px; }
+nav { display: flex; gap: 15px; flex-wrap: wrap; }
+header h1 { margin: 8px 0 20px; font-size: clamp(32px, 5vw, 64px); line-height: 1.12; letter-spacing: -0.045em; }
+.field { margin-bottom: 18px; }
+.field > label { display: block; margin-bottom: 6px; font-weight: bold; }
+input:not([type="radio"]):not([type="checkbox"]), select, textarea { width: 100%; padding: 10px 12px; font: inherit; border: 1px solid #888; border-radius: 5px; background: white; color: #222; }
+textarea { min-height: 140px; resize: vertical; }
+fieldset { margin: 0 0 18px; padding: 12px; border: 1px solid #aaa; border-radius: 5px; }
+legend { padding: 0 5px; font-weight: bold; }
+.choice { display: flex; align-items: flex-start; gap: 8px; margin: 8px 0; }
+.choice input { margin-top: 6px; flex-shrink: 0; }
+button { padding: 11px 24px; font: inherit; border: 1px solid #222; border-radius: 5px; background: tomato; color: #111; cursor: pointer; }
+button:hover { background: #ff8873; }
+input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid #b63a21; outline-offset: 3px; }
+.note { font-size: 14px; color: #555; }
+.login-card { width: 100%; max-width: 400px; padding: 30px; border-radius: 12px; background: rgba(255,255,255,.96); }
+.login-card button { width: 100%; }
+@media (max-width: 600px) { .page { margin: 0; padding: 20px; border-radius: 0; } .login-card { padding: 24px; } }
+
+header, footer { padding: 24px max(5vw, calc((100vw - 1120px) / 2)); }
+header { background: #f0f0f0; border-bottom: 1px solid #d5d5d5; }
+header a { color: #393939; font-weight: 700; text-decoration: none; }
+header a:hover, header a.active { color: #c83e25; }
+footer { margin-top: auto; background: #222; color: white; }
+footer p { margin: 0; }
+footer a { color: white; }
+body { min-height: 100vh; display: flex; flex-direction: column; }
+.page { width: min(100%, 760px); }
+.login-page { background: #352a23 url("images/lunch.jpg") center / cover no-repeat fixed; }
+.login-page > header { background: rgb(240 240 240 / 92%); }
+.login-screen { flex: 1; display: grid; place-items: center; padding: 20px; }
+@media (max-width: 600px) {
+    header h1 { text-align: center; }
+    header nav { flex-direction: column; align-items: center; }
+}
