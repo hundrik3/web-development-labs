@@ -47,3 +47,5 @@ h2 { font-size: 16pt; break-after: avoid; }
 .dish-price, .dish-name { font-size: 11pt; }
 .dish-weight { color: black; }
 .field, fieldset { margin-bottom: 12pt; }
+
+.order-section { display: none; }
